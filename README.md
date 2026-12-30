@@ -9,17 +9,11 @@
 
 ## About Me
 
-안녕하세요. **정세윤 (SAEYOUN)**입니다.
+안녕하세요. <strong>정세윤 (SAEYOUN)</strong>입니다.
 
 영상 편집과 콘텐츠 기획을 중심으로 AI·데이터·웹 기술을 활용하고 있습니다. SBS 방송 콘텐츠 관리 경험과 영상·모션그래픽 교육을 바탕으로 기획부터 제작, 편집 및 검수까지 작업하고 있습니다.
 
-<table width="100%">
-  <tr>
-    <td align="center" width="33%"><b>VIDEO</b><br>영상 편집·제작</td>
-    <td align="center" width="33%"><b>AI</b><br>AI 콘텐츠 제작</td>
-    <td align="center" width="33%"><b>DATA & WEB</b><br>데이터·웹 활용</td>
-  </tr>
-</table>
+<p align="center"><img src="assets/pillars.png" alt="VIDEO 영상 편집·제작 · AI 콘텐츠 제작 · DATA & WEB 데이터·웹 활용" width="100%"></p>
 
 ## Featured Video Works
 
